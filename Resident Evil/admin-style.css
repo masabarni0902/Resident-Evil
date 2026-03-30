@@ -1,0 +1,53 @@
+body {
+    background: #050505;
+    color: #33ff33;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 30px;
+}
+
+.admin-container {
+    max-width: 1000px;
+    margin: auto;
+    border: 1px solid #ff0000;
+    padding: 20px;
+    background: rgba(10, 0, 0, 0.9);
+}
+
+h1 { color: #ff0000; border-bottom: 2px solid #ff0000; padding-bottom: 10px; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #330000; padding: 12px; text-align: left; }
+th { background: #1a0000; color: #ff4444; }
+
+
+.role-select {
+    background: #000;
+    color: #33ff33;
+    border: 1px solid #33ff33;
+    padding: 5px;
+    cursor: pointer;
+}
+
+
+.del-btn {
+    background: transparent;
+    color: #ff4444;
+    border: 1px solid #ff4444;
+    padding: 5px 10px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.del-btn:hover {
+    background: #ff4444;
+    color: #000;
+}
+
+.logout-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #ff4444;
+    text-decoration: none;
+    border: 1px solid #ff4444;
+    padding: 10px 15px;
+}

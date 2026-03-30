@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" type="image/png" href="/Resident Evil/Resident-Evil-Logo.jpg">
+  <title>Resident Evil Játékok</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Resident Evil Játékok</h1>
+    <div class="auth-buttons">
+      <button class="auth-btn" onclick="openModal('login')">Bejelentkezés</button>
+      <button class="auth-btn" onclick="openModal('register')">Regisztráció</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 0</p></div>
+        <div class="flip-card-back"><img src="./R0.jpg" alt="RE0" class="resident"></div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 1</p></div>
+        <div class="flip-card-back"><img src="./R1.jpg" alt="RE1" class="resident"></div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 2</p></div>
+        <div class="flip-card-back"><img src="./R2.jpg" alt="RE2" class="resident"></div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 3</p></div>
+        <div class="flip-card-back"><img src="./R3.jpg" alt="RE3" class="resident"></div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 4</p></div>
+        <div class="flip-card-back"><img src="./R4.jpg" alt="RE4" class="resident"></div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 5</p></div>
+        <div class="flip-card-back"><img src="./R5.jpg" alt="RE5" class="resident"></div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 6</p></div>
+        <div class="flip-card-back"><img src="./R6.jpg" alt="RE6" class="resident"></div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 7</p></div>
+        <div class="flip-card-back"><img src="./R7.jpg" alt="RE7" class="resident"></div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil Village</p></div>
+        <div class="flip-card-back"><img src="./R8.png" alt="RE8" class="resident"></div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil Requiem</p></div>
+        <div class="flip-card-back"><img src="./R9.jpg" alt="RE9" class="resident"></div>
+      </div>
+    </div>
+    </div>
+
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('login')">×</span>
+      <h2>Bejelentkezés</h2>
+      <form id="loginForm">
+        <input type="text" id="login-username" placeholder="Felhasználónév" required>
+        <input type="password" id="login-password" placeholder="Jelszó" required>
+        <button type="submit" class="btn-submit">Belépés</button>
+        <div class="switch-link">Nincs fiókod? <a href="#" onclick="switchModal('login','register')">Regisztrálj!</a></div>
+      </form>
+    </div>
+  </div>
+
+  <div id="registerModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('register')">×</span>
+      <h2>Regisztráció</h2>
+      <form id="regForm">
+        <input type="text" id="reg-name" placeholder="Teljes név" required>
+        <input type="email" id="reg-email" placeholder="E-mail" required>
+        <input type="password" id="reg-password" placeholder="Jelszó" required>
+        <button type="submit" class="btn-submit">Regisztrálok</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

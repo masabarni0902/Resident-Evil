@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/png" href="/Resident Evil/Resident-Evil-Logo.jpg">
+  <title>Resident Evil - Saját Fiók</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="user-style.css">
+</head>
+<body>
+  <header>
+    <h1 id="welcomeText">Üdvözlünk, Túlélő!</h1>
+    <a href="index.html" onclick="localStorage.removeItem('currentUser')" class="auth-btn">Kijelentkezés</a>
+  </header>
+
+  <div class="container">
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 0</p></div>
+        <div class="flip-card-back">
+          <img src="./R0.jpg" alt="RE0" class="resident">
+          <div class="description-overlay">
+            <p><b>Rebecca Chambers és Billy Coen története egy felborult vonaton, ahol fény derül az Umbrella sötét múltjára és a T-vírus eredetére.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 1</p></div>
+        <div class="flip-card-back">
+          <img src="./R1.jpg" alt="RE1" class="resident">
+          <div class="description-overlay">
+            <p><b>A S.T.A.R.S. csapat csapdába esik a Spencer-kastélyban. Chris Redfield és Jill Valentine próbálja túlélni az élőhalottak éjszakáját.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 2</p></div>
+        <div class="flip-card-back">
+          <img src="./R2.jpg" alt="RE2" class="resident">
+          <div class="description-overlay">
+            <p><b>Leon S. Kennedy és Claire Redfield Raccoon City pusztuló utcáin harcolnak, miközben a város teljesen fertőzötté válik.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 3</p></div>
+        <div class="flip-card-back">
+          <img src="./R3.jpg" alt="RE3" class="resident">
+          <div class="description-overlay">
+            <p><b>Jill Valentine menekülése a lángoló városból, miközben a megállíthatatlan Nemesis lohol a nyomában.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 4</p></div>
+        <div class="flip-card-back">
+          <img src="./R4.jpg" alt="RE4" class="resident">
+          <div class="description-overlay">
+            <p><b>Leon S. Kennedy egy spanyol faluba utazik, hogy kimentse az elnök lányát egy titokzatos és fanatikus szekta karmaiból.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 5</p></div>
+        <div class="flip-card-back">
+          <img src="./R5.jpg" alt="RE5" class="resident">
+          <div class="description-overlay">
+            <p><b>Chris Redfield és Sheva Alomar Afrikában száll szembe egy új biológiai fegyverrel és a visszatérő Albert Weskerrel.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 6</p></div>
+        <div class="flip-card-back">
+          <img src="./R6.jpg" alt="RE6" class="resident">
+          <div class="description-overlay">
+            <p><b>Több szálon futó történet, ahol Leon, Chris és Jake próbálják megállítani a globális C-vírus katasztrófát.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil 7</p></div>
+        <div class="flip-card-back">
+          <img src="./R7.jpg" alt="RE7" class="resident">
+          <div class="description-overlay">
+            <p><b>Ethan Winters felesége után kutatva egy hátborzongató mocsárvidéki házba téved, ahol a bomlott Baker család várja.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil Village</p></div>
+        <div class="flip-card-back">
+          <img src="./R8.png" alt="RE8" class="resident">
+          <div class="description-overlay">
+            <p><b>Ethan Winters havas, farkasemberek lakta faluban harcol, hogy visszaszerezze elrabolt lányát a titokzatos Mother Mirandától.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front"><p class="title">Resident Evil Requiem</p></div>
+        <div class="flip-card-back">
+          <img src="./R9.jpg" alt="RE9" class="resident">
+          <div class="description-overlay">
+            <p><b>A széria legújabb fejezete, ahol a biológiai terrorizmus elleni harc egy minden eddiginél sötétebb és ismeretlenebb irányba folytatódik.</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const user = JSON.parse(localStorage.getItem('currentUser'));
+    if(user) {
+      document.getElementById('welcomeText').innerText = "Üdvözlünk, " + user.name + "!";
+    } else {
+      window.location.href = "index.html"; 
+    }
+  </script>
+</body>
+</html>

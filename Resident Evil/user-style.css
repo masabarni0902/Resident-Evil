@@ -1,0 +1,115 @@
+/* A kártya hátulján lévő extra réteg */
+.description-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85); /* Sötét áttetsző háttér */
+  color: #ef4444; /* Resident Evil vörös */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0; /* Alapból láthatatlan */
+  transition: opacity 0.4s ease;
+  border-radius: 1rem;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+/* Amikor a kártya már megfordult ÉS a hátuljára viszed az egeret */
+.flip-card-back:hover .description-overlay {
+  opacity: 1;
+}
+
+.resident {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+/* user-style.css */
+
+/* A rács beállítása */
+/* 1. A rács, ami egymás mellé teszi őket */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100% !important;
+}
+
+/* 2. A kártya egyedi mérete és távolsága */
+.flip-card {
+  width: 200px;
+  height: 280px;
+  perspective: 1000px;
+  background-color: transparent;
+  margin-bottom: 20px; /* Biztonsági távolság alul is */
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+/* FONTOS: Csak az a kártya forduljon, amire rámutatsz! */
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: 1rem;
+  border: 1px solid #dc2626;
+  overflow: hidden;
+}
+
+.flip-card-back {
+  transform: rotateY(180deg);
+  background: #111;
+}
+
+.resident {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Leírás réteg */
+.description-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  text-align: center;
+  font-size: 0.8rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 5;
+}
+
+/* Csak a kártya hátulján jelenjen meg a szöveg, ha hoverelsz */
+.flip-card-back:hover .description-overlay {
+  opacity: 1;
+}
